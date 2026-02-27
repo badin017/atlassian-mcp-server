@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "enterprise-search": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["-m", "enterprise_search.server"],
+      "cwd": "${workspaceFolder}/src",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}

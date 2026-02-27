@@ -1,0 +1,5 @@
+Initial implementation of Enterprise MCP server for VS Code Copilot
+
+Adds a FastMCP-based Python server that gives GitHub Copilot direct access
+to internal Confluence, Jira, and GitHub Enterprise. Copilot searches all
+three sources in parallel before falling back to its own knowledge.
